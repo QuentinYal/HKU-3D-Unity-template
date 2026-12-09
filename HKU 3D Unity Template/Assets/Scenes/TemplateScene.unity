@@ -638,7 +638,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: aeacb81762233634fb2b23a8a84b7a3b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -670,6 +670,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 253641289}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &316332282 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7634333179922253636, guid: f9d356e5e0b5f414aa508e20b14f383a, type: 3}
+  m_PrefabInstance: {fileID: 1412462779}
+  m_PrefabAsset: {fileID: 0}
+--- !u!81 &316332286
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 316332282}
+  m_Enabled: 1
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -878,7 +891,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d4830a6cb8e531545971a2d6ce4d6b51, type: 2}
+  - {fileID: 2100000, guid: aeacb81762233634fb2b23a8a84b7a3b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1177,6 +1190,174 @@ PrefabInstance:
     - target: {fileID: 810808071647966720, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
       propertyPath: m_Name
       value: PlayerInput
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_Actions
+      value: 
+      objectReference: {fileID: -944628639613478452, guid: 029d429a4681b9e4f92c7a59090f1fb5, type: 3}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_DefaultActionMap
+      value: Gameplay
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.size
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[0].m_ActionId
+      value: d8cc808a-f2e1-4af1-9496-ede4bc8900c4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_ActionId
+      value: d7a2e33f-8ee1-4e3f-a37b-ecb3533b6df9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionId
+      value: 24816c2d-9bb8-42f2-b254-535302b87bf1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_ActionId
+      value: 677a3b8c-003d-4803-9a52-816e45a4af02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[4].m_ActionId
+      value: d558588d-9fc2-406f-97b2-170c80972d30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[5].m_ActionId
+      value: 242a886a-df61-4ee8-8de8-9dd6a722e4f4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[6].m_ActionId
+      value: ce55aef8-db41-4b77-907d-d88a4c96df9b
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[7].m_ActionId
+      value: 301d0b85-4e1f-478b-8dab-7084c4680ac0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_ActionId
+      value: 8c371808-74dc-4208-8d29-1df4cf2ebfc1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[9].m_ActionId
+      value: c95b2375-e6d9-4b88-9c4c-c5e76515df4b
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[10].m_ActionId
+      value: 7607c7b6-cd76-4816-beef-bd0341cfe950
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[11].m_ActionId
+      value: 15cef263-9014-4fd5-94d9-4e4a6234a6ef
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_ActionId
+      value: 32b35790-4ed0-4e9a-aa41-69ac6d629449
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[13].m_ActionId
+      value: 3c7022bf-7922-4f7c-a998-c437916075ad
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[14].m_ActionId
+      value: 44b200b1-1557-4083-816c-b22cbdf77ddf
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[15].m_ActionId
+      value: dad70c86-b58c-4b17-88ad-f5e53adf419e
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[16].m_ActionId
+      value: 0489e84a-4833-4c40-bfae-cea84b696689
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[17].m_ActionId
+      value: 24908448-c609-4bc3-a128-ea258674378a
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[18].m_ActionId
+      value: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[0].m_ActionName
+      value: 'Gameplay/Look[/Mouse/delta,/XInputControllerWindows/rightStick]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_ActionName
+      value: 'Gameplay/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/XInputControllerWindows/leftStick]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionName
+      value: 'Gameplay/Jump[/Keyboard/space,/XInputControllerWindows/buttonSouth]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_ActionName
+      value: 'Gameplay/Crouch[/Keyboard/leftCtrl,/XInputControllerWindows/buttonEast]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[4].m_ActionName
+      value: 'Gameplay/Attack[/Mouse/leftButton,/XInputControllerWindows/rightTrigger]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[5].m_ActionName
+      value: 'Gameplay/HoldAttack[/Mouse/rightButton,/XInputControllerWindows/leftTrigger]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[6].m_ActionName
+      value: 'Gameplay/Emote1[/XInputControllerWindows/dpad/up]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[7].m_ActionName
+      value: 'Gameplay/Emote2[/XInputControllerWindows/dpad/left]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_ActionName
+      value: 'Gameplay/Emote3[/XInputControllerWindows/dpad/right]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[9].m_ActionName
+      value: 'UI/Navigate[/XInputControllerWindows/leftStick/up,/XInputControllerWindows/rightStick/up,/XInputControllerWindows/leftStick/down,/XInputControllerWindows/rightStick/down,/XInputControllerWindows/leftStick/left,/XInputControllerWindows/rightStick/left,/XInputControllerWindows/leftStick/right,/XInputControllerWindows/rightStick/right,/XInputControllerWindows/dpad,/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[10].m_ActionName
+      value: 'UI/Submit[/Keyboard/enter,/XInputControllerWindows/buttonSouth]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[11].m_ActionName
+      value: 'UI/Cancel[/Keyboard/escape,/XInputControllerWindows/buttonEast]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_ActionName
+      value: 'UI/Point[/Mouse/position,/Pen/position]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[13].m_ActionName
+      value: 'UI/Click[/Mouse/leftButton,/Pen/tip]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[14].m_ActionName
+      value: 'UI/RightClick[/Mouse/rightButton]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[15].m_ActionName
+      value: 'UI/MiddleClick[/Mouse/middleButton]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[16].m_ActionName
+      value: 'UI/ScrollWheel[/Mouse/scroll]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[17].m_ActionName
+      value: UI/TrackedDevicePosition
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[18].m_ActionName
+      value: UI/TrackedDeviceOrientation
+      objectReference: {fileID: 0}
+    - target: {fileID: 4323651163327969509, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
+      propertyPath: m_ActionEvents.Array.data[0].m_PersistentCalls.m_Calls.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5895921385850717095, guid: 3d2178936b0f37e44b8fde58ca564367, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2782,7 +2963,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6783583967997877992, guid: f9d356e5e0b5f414aa508e20b14f383a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1316806643}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7634333179922253636, guid: f9d356e5e0b5f414aa508e20b14f383a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 316332286}
   m_SourcePrefab: {fileID: 100100000, guid: f9d356e5e0b5f414aa508e20b14f383a, type: 3}
 --- !u!1 &1562491357
 GameObject:

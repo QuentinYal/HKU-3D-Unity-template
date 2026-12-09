@@ -42,7 +42,7 @@ public class ThirdPersonPlayer : MonoBehaviour
 
         var characterInput = new CharacterInput
         {
-            Rotation = playerCamera.transform.rotation,
+            Rotation = Quaternion.Euler(0f, Camera.main.transform.eulerAngles.y, 0),
             Move = input.Move.ReadValue<Vector2>(),
             Jump = input.Jump.WasPressedThisFrame(),
             JumpSustain = input.Jump.IsPressed(),
